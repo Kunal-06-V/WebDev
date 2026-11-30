@@ -229,12 +229,12 @@
 // })
 // ! Extracting Form Data : 
 
-let form = document.querySelector("form");
+// let form = document.querySelector("form");
 
-form.addEventListener("submit",function(event){
-    event.preventDefault();
+// form.addEventListener("submit",function(event){
+//     event.preventDefault();
     
-    console.dir(form);
+//     console.dir(form);
     
 //     let user = document.querySelector("#user");
 //     //    console.log(user);
@@ -245,15 +245,115 @@ form.addEventListener("submit",function(event){
 //          console.log(pass.value);
 
 //   alert(`Hi, ${user.value} your password is set to ${pass.value}`);
-    let user = this.elements[0];  // this or form are same to access 
-    let pass = form.elements[1]; // element in it 
-       console.log(user.value);
-       console.log(pass.value);
-    let email = form.elements[2];
-    console.log(email.value);
+//     let user = this.elements[0];  // this or form are same to access 
+//     let pass = form.elements[1]; // element in it 
+//        console.log(user.value);
+//        console.log(pass.value);
+//     let email = form.elements[2];
+//     console.log(email.value);
        
 
-})
+// })
 
 // ! More Event : 
 
+// ? Change Event : 
+// let user = document.querySelector("#user");
+
+// user.addEventListener("change",function (){
+//     console.log("changed  event");
+//     console.log("final value :",this.value);
+    
+// })
+// ? Input Event : 
+
+// user.addEventListener("input",function (){
+//     console.log("input event");
+//     console.log("final value :",this.value);
+    
+// })
+
+// * Prtactice for more event 
+
+// let input = document.querySelector("#text");
+// let para  = document.querySelector("p");
+
+// input.addEventListener("input", function(){
+//     console.log(input.value);
+//     para.innerText = input.value;
+// })
+
+// ? Assignment Practice 
+// * Q1 
+
+// let btn = document.querySelector("button");
+//  function mouseOut(){
+//     console.log("Mouse moved out");
+    
+// }
+
+// btn.addEventListener("mouseout",mouseOut); 
+// btn.addEventListener("mouseout", function() {
+//     console.log("Mouse left the button!");
+// });
+
+// let btn = document.querySelector("button");
+
+// console.log("Button selected:", btn);
+
+// btn.addEventListener("mouseover", function() {
+//     console.log("Mouse entered button");
+// });
+
+// btn.addEventListener("mouseout", function() {
+//     console.log("Mouse left button");
+// });
+
+// let inp = document.querySelector("#text");
+
+// inp.addEventListener("keypress" , function(e){
+//     console.log("Key : "+e.key);
+// })
+
+// * use in scroll the window browser 
+
+// window.addEventListener("scroll",function(){
+//     console.log("page scroll");
+    
+// })
+
+
+// window.addEventListener("load",function(){
+//     console.log("page load");
+    
+// })
+
+// * Q2 
+
+// let button = document.createElement("button");
+
+// button.innerText = "Click Me!";
+
+// let body = document.querySelector("body");
+
+// body.append(button);
+
+// button.addEventListener("click",function(){
+//     button.style.backgroundColor = "green";
+// })
+
+
+
+// let input = document.createElement("input");
+// let h2 = document.createElement("h2");
+// h2.innerText = "Heading";
+// let body = document.querySelector("body");
+// body.append(h2);
+// body.append(input);
+
+// input.addEventListener("input",function(){
+//       console.log(  input.value);
+
+//     h2.innerText = input.value.replace(/[^a-zA-Z ]/g,"");
+    
+// })

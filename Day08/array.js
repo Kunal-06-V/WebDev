@@ -537,3 +537,35 @@
 //     role: "Developer"
 // };
 // console.log(mergeObjects(obj1, obj2));
+
+// const user = {
+//     name: "Rahul",
+//     age: 21,
+//     city: "Mumbai"
+// };
+
+// const { name, ...details } = user;
+
+// const updatedUser = { ...user, age: 25 };
+
+// console.log(name);
+// console.log(details);
+// console.log(updatedUser);
+// console.log(user);
+
+// const person = {
+//     name: "Rahul"
+// };
+
+// function greet(city, age) {
+//     console.log(this.name, city, age);
+// }
+
+// greet.call(person, "Mumbai", 21);
+
+// greet.apply(person, ["Pune", 22]);
+
+// const newGreet = greet.bind(person, "Delhi", 23);
+
+// newGreet();
+

@@ -151,3 +151,29 @@
 //     console.log("arr");
     
 // }
+
+// const students = [
+//     { name: "Rahul", marks: 85 },
+//     { name: "Amit", marks: 45 },
+//     { name: "Priya", marks: 92 },
+//     { name: "Neha", marks: 35 },
+//     { name: "Rohan", marks: 75 }
+// ];
+
+// const names = students.filter((el)=>
+//     el.marks >= 60
+// ).map((el) =>  el.name);
+// console.log(names);
+
+
+// const products = [
+//     { name: "Laptop", price: 50000, quantity: 2 },
+//     { name: "Mouse", price: 500, quantity: 3 },
+//     { name: "Keyboard", price: 1500, quantity: 2 },
+//     { name: "Monitor", price: 10000, quantity: 1 }
+// ];
+
+// let totalCost = products.reduce((acc , curr)=>{
+//      return acc = acc +  curr.price * curr.quantity;
+// },0)
+// console.log(totalCost);
